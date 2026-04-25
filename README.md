@@ -61,43 +61,41 @@ Content-Type: application/json
 
 ## Proje Yapısı
 
+```
 ATMProject/
-├── src/
-│   ├── main/
-│   │   ├── java/com/bank/ATMProject/
-│   │   │   ├── config/
-│   │   │   │   └── PasswordEncoderConfig.java
-│   │   │   ├── controller/
-│   │   │   │   └── AuthController.java
-│   │   │   ├── dto/
-│   │   │   │   ├── CreateUserRequest.java
-│   │   │   │   ├── LoginRequest.java
-│   │   │   │   ├── LogoutRequest.java
-│   │   │   │   └── RefreshTokenRequest.java
-│   │   │   ├── exception/
-│   │   │   │   └── GeneralExceptionHandler.java
-│   │   │   ├── model/
-│   │   │   │   ├── enums/
-│   │   │   │   │   └── Role.java
-│   │   │   │   ├── RefreshToken.java
-│   │   │   │   └── User.java
-│   │   │   ├── repository/
-│   │   │   │   ├── RefreshTokenRepository.java
-│   │   │   │   └── UserRepository.java
-│   │   │   ├── security/
-│   │   │   │   ├── JwtAuthFilter.java
-│   │   │   │   ├── SecurityConfig.java
-│   │   │   │   ├── TokenCleanupTask.java
-│   │   │   │   └── TokenPair.java
-│   │   │   ├── service/
-│   │   │   │   ├── JwtService.java
-│   │   │   │   └── UserService.java
-│   │   │   └── AtmProjectApplication.java
-│   │   └── resources/
-│   │       └── application.properties
-├── docker-compose.yml
-├── pom.xml
-└── README.md
+└── src/
+    └── main/
+        └── java/
+            └── com.bank.ATMProject/
+                ├── config/
+                │   └── PasswordEncoderConfig.java
+                ├── controller/
+                │   └── AuthController.java
+                ├── dto/
+                │   ├── CreateUserRequest.java
+                │   ├── LoginRequest.java
+                │   ├── LogoutRequest.java
+                │   └── RefreshTokenRequest.java
+                ├── exception/
+                │   └── GeneralExceptionHandler.java
+                ├── model/
+                │   ├── enums/
+                │   │   └── Role.java
+                │   ├── RefreshToken.java
+                │   └── User.java
+                ├── repository/
+                │   ├── RefreshTokenRepository.java
+                │   └── UserRepository.java
+                ├── security/
+                │   ├── JwtAuthFilter.java
+                │   ├── SecurityConfig.java
+                │   ├── TokenCleanupTask.java
+                │   └── TokenPair.java
+                ├── service/
+                │   ├── JwtService.java
+                │   └── UserService.java
+                └── AtmProjectApplication.java
+```
 
 
 **Not**: Bu proje n11 backend bootcamp için geliştirilmiştir.
